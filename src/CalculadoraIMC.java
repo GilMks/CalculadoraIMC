@@ -22,7 +22,7 @@ public class CalculadoraIMC{
             System.out.println("Classificação: Abaixo do peso ");
         } else if (imc < 24.9) {
             System.out.println("Classificação: Peso normal");
-        } else if (imc <29.9) {
+        } else if (imc < 29.9) {
             System.out.println("Classificação: Acima do peso");
         } else {
             System.out.println("Classificação: Obesidade");
